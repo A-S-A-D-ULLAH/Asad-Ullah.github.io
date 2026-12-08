@@ -198,7 +198,20 @@ section:not(.alt) .job { background: var(--surface); }
 .card .links span { color: var(--muted); font-weight: 500; }
 .card.featured { grid-column: span 2; flex-direction: row; }
 .card.featured .thumb { flex: 1.1; aspect-ratio: auto; min-height: 300px; }
-.card.featured .thumb img { object-fit: cover; object-position: top center; }
+.card.featured .thumb {
+  padding: 28px 0 0 28px;
+  background: linear-gradient(145deg, var(--accent-soft), color-mix(in srgb, var(--accent-2) 22%, var(--surface)));
+  border-right: 1px solid var(--border);
+}
+.card.featured .thumb img {
+  object-fit: cover; object-position: top left;
+  border-radius: 10px 0 0 0;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, .18);
+}
+.card.featured .badge { z-index: 1; }
+@media (max-width: 980px) {
+  .card.featured .thumb { padding: 20px 0 0 20px; border-right: 0; border-bottom: 1px solid var(--border); }
+}
 .card.more { text-decoration: none; color: inherit; justify-content: center; background: linear-gradient(160deg, var(--surface), var(--accent-soft)); border-style: dashed; }
 .card.more .body { justify-content: center; color: var(--text); }
 .card.more:hover { text-decoration: none; }
