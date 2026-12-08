@@ -1,557 +1,380 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Asad Portfolio - Index</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: MyResume - v4.10.0
-  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asad Ullah · Computer Vision &amp; Machine Learning Engineer</title>
+  <meta name="description" content="Asad Ullah, Computer Vision Engineer in Brussels. Anomaly detection, automated optical inspection, MLOps and explainable AI.">
+  <meta property="og:title" content="Asad Ullah · Computer Vision &amp; ML Engineer">
+  <meta property="og:description" content="Building and deploying computer vision models in production, from industrial inspection to energy forecasting.">
+  <meta property="og:image" content="assets/img/headshot.jpg">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-
 <body>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <!-- <button type="button" class="mobile-nav-toggle d-xl-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
-  <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm18 2-10 7L2 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M12 18v-6M9 15l3 3 3-3"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 6h18M3 12h18M3 18h18"/></symbol>
+</svg>
 
-    <nav id="navbar" class="navbar nav-menu">
-      <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-        <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>
-        <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>
-        <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-      </ul>
-    </nav><!-- .nav-menu -->
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Asad<span>.</span>Ullah</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <ul class="nav-links">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
-  </header><!-- End Header -->
+<main id="top">
 
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Asad Ullah</h1>
-      <p>I'm <span class="typed" data-typed-items="Computer Vision Engineer, Machine Learning Engineer, Researcher,"></span></p>
-      <div class="social-links">
-        <a href="https://twitter.com/" class="twitter"><i class="bx bxl-twitter"></i></a>
-        <a href="https://www.facebook.com/profile.php?id=100005054985795" class="facebook"><i class="bx bxl-facebook"></i></a>
-        <a href="https://www.instagram.com/asad_khan_u" class="instagram"><i class="bx bxl-instagram"></i></a>
-        <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
-        <a href="https://www.linkedin.com/in/asad-ullah-khan-98241a185/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Computer Vision Engineer at Railnova</span>
+        <h1>Hi, I'm <span class="grad">Asad Ullah</span></h1>
+        <p class="role">Machine learning &amp; computer vision engineer · Brussels, Belgium</p>
+        <p class="lead">I build and deploy models that run in production, from automated optical inspection of electronic boards to energy forecasting. I work across the whole lifecycle: data, training, evaluation, deployment and monitoring, with a focus on anomaly detection, MLOps and, increasingly, LLM applications.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact"><svg class="icon"><use href="#i-mail"/></svg> Get in touch</a>
+          <a class="btn" href="assets/Asad_Ullah_CV.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-doc"/></svg> Download CV</a>
+          <a class="btn" href="https://www.linkedin.com/in/asad-ullah-khan-98241a185/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg> LinkedIn</a>
+          <a class="btn" href="https://github.com/A-S-A-D-ULLAH" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> GitHub</a>
+        </div>
+        <div class="meta">
+          <span><svg class="icon"><use href="#i-pin"/></svg> Brussels, Belgium</span>
+          <span><svg class="icon"><use href="#i-cap"/></svg> MSc Applied Informatics (AI), VUB</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/img/headshot.jpg" alt="Portrait of Asad Ullah" width="300" height="300">
       </div>
     </div>
-  </section><!-- End Hero -->
+  </header>
 
-  <main id="main">
+  <!-- ===== Impact ===== -->
+  <div class="wrap stats reveal">
+    <div class="stat"><b>50+</b><small>anomaly detection models in production for AOI</small></div>
+    <div class="stat"><b>2.7%</b><small>false-reject rate, with high defect sensitivity</small></div>
+    <div class="stat"><b>up to 50%</b><small>energy cost reduction from battery &amp; grid strategies</small></div>
+    <div class="stat"><b>2</b><small>peer-reviewed publications (IEEE Access, Springer)</small></div>
+  </div>
 
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>About</h2>
-          <p>Hello! Hey there! I'm Asad Ullah, a Master student at Vrije Universiteit Brussels. I'm a developer with a passion for AI, particularly machine learning, deep learning, and computer vision. I enjoy building things with Python and have a interest in industrial applications. I'm also actively involved in research and have published papers in reputable journals. I’m also a fan of building full-stack AI projects. Django, Flask, and QtPy are my go-to tools for bringing AI backends to life and creating awesome user interfaces.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content">
-            <h3>Researcher &amp; Machine Learning Engineer.</h3>
-            <p class="fst-italic">
-    
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>15 June 1999</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Gender:</strong> <span>Male</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Github:</strong> <span>https://github.com/A-S-A-D-ULLAH</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+32 465748211</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Brussels</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Country:</strong> <span>Belgium</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>25</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor in Computer Science</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Current Studing:</strong> <span>Master in Computer Science</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>University:</strong> <span>Vrije University Brussels</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>asad303010@gmail.com</span></li>
-                </ul>
-              </div>
-            </div>
-            <p>
-             
-            </p>
-          </div>
-        </div>
-
+  <!-- ===== Experience ===== -->
+  <section class="block" id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Experience</div>
+        <h2>Where I've worked</h2>
+        <p>3+ years building computer vision and ML systems for industry: inspection, energy and manufacturing.</p>
       </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= Facts Section ======= -->
-    <section id="facts" class="facts">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p></p>
-        </div>
-
-        <div class="row">
-
-          <div class="col-lg-3 col-md-6">
-            <div class="count-box">
-              <i class="bi bi-emoji-smile"></i>
-              <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
-              <p>Happy Clients</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 mt-5 mt-md-0">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="21" data-purecounter-duration="1" class="purecounter"></span>
-              <p>Projects</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <span data-purecounter-start="0" data-purecounter-end="240" data-purecounter-duration="1" class="purecounter"></span>
-              <p>Hours Of Support</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-            <div class="count-box">
-              <i class="bi bi-award"></i>
-              <span data-purecounter-start="0" data-purecounter-end="1" data-purecounter-duration="1" class="purecounter"></span>
-              <p>Awards</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Facts Section -->
-
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          
-        </div>
-
-        <div class="row skills-content">
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill">Python <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="90"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">TensorFlow <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">scikit-learn <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Object Detection <i class="val">94%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Forecasting <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6">
-
-            <div class="progress">
-              <span class="skill">OpenCV <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">PyTorch <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Research Analysis <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">Image Processing <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            <div class="progress">
-              <span class="skill">Machine Learning <i class="val">95%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Skills Section -->
-
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Resume</h2>  
-        </div>
-
-    
-
-            <h3 class="resume-title">Education</h3>
-
-            <div class="resume-item">
-              <h4>Master in Computer Science</h4>
-              <h5>2024-2026</h5>
-              <ul>
-                <p><em>Vrije University Brussels, Belgium</em></p>
-              </ul>
-              <h4>Bachelor of Computer Science</h4>
-              <h5>2018 - 2022</h5>
-          
-              <p><em>COMSATS University Islamabad Attock, Pakistan</em></p>
-              
-            </div>
-          <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Python Developer</h4>
-              <h5>Feb-2025 - Sep-2025</h5>
-              <ul>
-                <li>Developed time-series forecasting models for energy consumption optimization using Python, Prophet, and scikit learn, contributing to green energy initiatives.</li>
-                <li>Collaborated with data scientists and engineers to deploy scalable forecasting solutions.</li>
-              </ul>
-
-              
-              <h4>AI Engineer</h4>
-              <h5>June-2023 - July-2024</h5>
-              <ul>
-                <li>Developed and implemented advanced AI algorithms, with a focus on computer vision, to enhance product offerings.</li>
-                <li>Collaborated with cross-functional teams to design, build, and deploy AI solutions tailored to client needs.</li>
-                <li>Conducted data analysis and provided insights to optimize AI models for performance and accuracy.</li>
-                <li>Played a key role in various projects, contributing to the company’s growth and innovation in the AI space.</li>
-              </ul>
-
-              
-              <h4>Deep Learning Internship</h4>
-              <h5>March-2023 - May-2023</h5>
-              <ul>
-                <li>Remote-based Deep Learning Engineer Internship at Bytewise, specializing in machine learning and deep learning in a Python environment.</li>
-                <li>Focused on developing and implementing neural networks to solve complex problems.</li>
-                <li>Proficient in layer tuning, optimizer selection, and designing effective loss functions for improved model performance</li>
-              </ul>
-                <h4>Freelancer at Fiverr</h4>
-              <h5>2022 - Present</h5>
-              <ul>
-                <li>Do Machine Learning and Deep Learning Task and Project. </li>
-                <li>Do Data cleaning, Data manipulation and Data handling process using python </li>
-               
-              </ul>
-            </div>
-          
-          
-          </div>
-         
-         
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Portfolio</h2>
-          <p>Following are some my Projects.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-12 d-flex justify-content-center" data-aos="fade-up" data-aos-delay="100">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">App</li>
-              <li data-filter=".filter-card">Card</li>
-              <li data-filter=".filter-web">Web</li>
+      <div class="timeline">
+        <article class="job reveal">
+          <div class="when"><b>Feb 2026 – Present</b>Brussels, Belgium</div>
+          <div>
+            <h3>Computer Vision Engineer · <a class="company" href="https://www.railnova.eu/" target="_blank" rel="noopener">Railnova</a></h3>
+            <ul>
+              <li>Develop, fine-tune and retrain <strong>50+ anomaly detection models</strong> for <strong>Automated Optical Inspection (AOI)</strong> of electronic boards in production, extending coverage to new products.</li>
+              <li>Reduced false rejects to <strong>2.7%</strong> by analysing false positives and false negatives and finding their causes, while keeping defect detection sensitivity high.</li>
+              <li>Built Grafana dashboards and data visualisations to monitor production data and model performance.</li>
+              <li>Keep code quality high through code review, unit testing and CI/CD, with Docker-based deployment.</li>
             </ul>
+            <div class="tags"><span class="tag">Anomaly detection</span><span class="tag">Anomalib</span><span class="tag">PyTorch</span><span class="tag">ONNX</span><span class="tag">Grafana</span><span class="tag">Docker</span><span class="tag">CI/CD</span></div>
           </div>
-        </div>
-
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
-
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-11.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Almond Detection in Tree</h4>
-                <p>using Yolov8 with tilling and Sliced Predection </p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-22.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
+        </article>
+        <article class="job reveal">
+          <div class="when"><b>Feb 2025 – Sep 2025</b>Brussels, Belgium</div>
+          <div>
+            <h3>AI Engineer · <span class="company">ReVolta</span></h3>
+            <ul>
+              <li>Built and put into production ML-driven <strong>predictive analytics</strong> and energy optimisation systems for grid, solar (PV) and battery usage.</li>
+              <li>Implemented battery charge/discharge and grid interaction strategies, achieving <strong>up to 50% energy cost reduction</strong>.</li>
+              <li>Deployed scalable, real-time forecasting, analytics and optimisation pipelines supporting green-energy initiatives.</li>
+            </ul>
+            <div class="tags"><span class="tag">Time-series forecasting</span><span class="tag">Optimisation</span><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Prophet</span></div>
           </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-22.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Dental Quality Control</h4>
-                <p>Flash Intensity Detection, Light Reflectance Measurement, Tray Transparency Assessment</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
+        </article>
+        <article class="job reveal">
+          <div class="when"><b>Jun 2023 – Jul 2024</b>Sternenfels, Germany</div>
+          <div>
+            <h3>AI Engineer · <span class="company">xis.ai</span></h3>
+            <ul>
+              <li>Joined an industrial computer vision startup at its <strong>founding stage</strong> and helped build the core technical infrastructure from the ground up.</li>
+              <li>Built <strong>xis dev</strong>, a no-code AI platform that lets factory operators label data, train models and run live inference without writing code.</li>
+              <li>Developed and optimised <strong>YOLO, Anomalib and DETR</strong> models for detection, segmentation, classification and anomaly detection across many inspection scenarios.</li>
+              <li>Integrated industrial cameras and edge devices (<strong>NVIDIA Jetson</strong>) for low-latency inference, and worked directly with customers to turn inspection requirements into deployed solutions.</li>
+            </ul>
+            <div class="tags"><span class="tag">YOLO</span><span class="tag">DETR</span><span class="tag">Anomalib</span><span class="tag">NVIDIA Jetson</span><span class="tag">TensorRT</span><span class="tag">Edge AI</span></div>
           </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-33.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Frame Interpolation using FILM model</h4>
-                <p>Frame interpolation is the task of synthesizing many in-between images from a given set of images. The technique is often used for frame rate upsampling or creating slow-motion video effects.</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Covid-19 Detection</h4>
-                <p>using Chest X-ray</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 1"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Watermark Detection</h4>
-                <p>using InceptionResNetV2</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="">
-              <div class="portfolio-info">
-                <h4>Gender Detection</h4>
-                <p>using Machine learning</p>
-                <div class="portfolio-links">
-                  <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
-                  <a href="portfolio-details.html" class="portfolio-details-lightbox" data-glightbox="type: external" title="Portfolio Details"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          
-
-      </div>
-    </section><!-- End Portfolio Section -->
-
-    
-
-   
-
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-        </div>
-
-        <div class="row mt-1">
-
-          <div class="col-lg-4">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Brussels, Belgium</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>asad303010@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>+92 314 528 9194</p>
-              </div>
-
-            </div>
-
-          </div>
-
-          <div class="col-lg-8 mt-5 mt-lg-0">
-
-            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
-              <div class="row">
-                <div class="col-md-6 form-group">
-                  <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
-                </div>
-                <div class="col-md-6 form-group mt-3 mt-md-0">
-                  <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
-                </div>
-              </div>
-              <div class="form-group mt-3">
-                <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" required>
-              </div>
-              <div class="form-group mt-3">
-                <textarea class="form-control" name="message" rows="5" placeholder="Message" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <h3>Asad Ullah</h3>
-      <p>Be yourself; everyone else is already taken.</p>
-      <div class="social-links">
-        <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-        <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-        <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
-        <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-      </div>
-      <div class="copyright">
-        &copy; Copyright <strong><span>MyResume</span></strong>. All Rights Reserved
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: [license-url] -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/ -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        </article>
       </div>
     </div>
-  </footer><!-- End Footer -->
+  </section>
 
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <!-- ===== Projects ===== -->
+  <section class="block alt" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Projects</div>
+        <h2>Selected work</h2>
+        <p>Research, side projects and earlier work, mostly computer vision for real-world inspection problems.</p>
+      </div>
+      <div class="filters reveal" role="tablist">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="cv">Computer vision</button>
+        <button class="filter" data-filter="llm">LLM &amp; apps</button>
+        <button class="filter" data-filter="research">Research &amp; data</button>
+      </div>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+      <div class="grid">
+        <!-- Thesis -->
+        <article class="card featured reveal" data-cat="research llm">
+          <div class="thumb"><span class="badge">Master's thesis · EU project</span><img src="assets/img/projects/thesis.jpg" alt="Prediction summary screen of the early school leaving prototype" loading="lazy"></div>
+          <div class="body">
+            <h3>Explainable Prediction of Early School Leaving</h3>
+            <p>An end-to-end early-warning web prototype that predicts which students are at risk of leaving school early, and explains <em>why</em>. It was trained on real datasets from <strong>Belgium, Italy, Portugal and Romania</strong>, with a separate model per country.</p>
+            <p>I compared five models (logistic regression, decision tree, random forest, neural network, XGBoost). Each prediction comes with <strong>SHAP</strong> explanations and <strong>DiCE</strong> counterfactuals, and a <strong>local LLM</strong> writes a short, actionable summary for educators, so student data never leaves the school.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">DiCE</span><span class="tag">Local LLM</span><span class="tag">Explainable AI</span></div>
+            <div class="links"><span><svg class="icon"><use href="#i-lock"/></svg> Code private (EU project)</span></div>
+          </div>
+        </article>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+        <!-- PathSense -->
+        <article class="card reveal" data-cat="cv">
+          <div class="thumb art"><span class="badge">In progress</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM12 17.5V14l-3-3 4-3 2 3h2"/></svg>
+          </div>
+          <div class="body">
+            <h3>PathSense: AI inspection for cycling paths</h3>
+            <p>Detects potholes and cracks on cycling paths, grades their severity, scores the overall surface condition and puts it on a map, so maintenance teams can fix the worst stretches first. The roadmap goes from a web proof of concept to a mobile app and a bike-mounted edge device.</p>
+            <div class="tags"><span class="tag">YOLO</span><span class="tag">FastAPI</span><span class="tag">Geospatial</span><span class="tag">Edge AI</span></div>
+            <div class="links"><span><svg class="icon"><use href="#i-lock"/></svg> Side project, code private</span></div>
+          </div>
+        </article>
 
+        <!-- ChefMate -->
+        <article class="card reveal" data-cat="llm">
+          <div class="thumb"><img src="assets/img/projects/chefmate.jpg" alt="ChefMate recipe dashboard with voice assistant" loading="lazy"></div>
+          <div class="body">
+            <h3>ChefMate: multimodal cooking assistant</h3>
+            <p>An LLM-powered assistant that generates recipes from your requests and voice commands. MediaPipe gesture recognition lets you move through the steps without touching the screen.</p>
+            <div class="tags"><span class="tag">LLMs</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">MediaPipe</span></div>
+            <div class="links"><a href="https://github.com/A-S-A-D-ULLAH/Chef-Mate" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> Code</a></div>
+          </div>
+        </article>
+
+        <!-- SOP -->
+        <article class="card reveal" data-cat="cv research">
+          <div class="thumb"><span class="badge">Published 2025</span><img src="assets/img/projects/sop.jpg" alt="Social distancing detection on a street scene" loading="lazy"></div>
+          <div class="body">
+            <h3>SOP Monitoring: mask &amp; social distancing</h3>
+            <p>Real-time video surveillance that flags people who aren't wearing a mask or keeping a 2-metre distance, with a web frontend. This was my BSc final-year project, later published at a Springer conference.</p>
+            <div class="tags"><span class="tag">YOLOv3</span><span class="tag">Transfer learning</span><span class="tag">OpenCV</span></div>
+            <div class="links"><a href="https://github.com/A-S-A-D-ULLAH/Sops-Monitoring-and-Detection-Mask-and-Social-distancing-YoloV3" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> Code</a><a href="https://doi.org/10.1007/978-3-031-91235-1_39" target="_blank" rel="noopener"><svg class="icon"><use href="#i-ext"/></svg> Paper</a></div>
+          </div>
+        </article>
+
+        <!-- Dental QC -->
+        <article class="card reveal" data-cat="cv">
+          <div class="thumb"><img src="assets/img/projects/dental.jpg" alt="Defects detected on a dental aligner tray" loading="lazy"></div>
+          <div class="body">
+            <h3>Dental tray quality control</h3>
+            <p>Automated visual inspection of dental aligner trays: detects flash, underfill and dirt, measures light reflectance and assesses tray transparency.</p>
+            <div class="tags"><span class="tag">Object detection</span><span class="tag">Industrial inspection</span><span class="tag">OpenCV</span></div>
+          </div>
+        </article>
+
+        <!-- Voids -->
+        <article class="card reveal" data-cat="cv">
+          <div class="thumb"><img src="assets/img/projects/voids.jpg" alt="X-ray image with detected solder voids" loading="lazy"></div>
+          <div class="body">
+            <h3>Solder void detection in X-ray</h3>
+            <p>Detects voids in solder joints on X-ray images of electronic components and classifies joints as OK or not OK for electronics quality control.</p>
+            <div class="tags"><span class="tag">YOLOv5</span><span class="tag">X-ray</span><span class="tag">Electronics</span></div>
+            <div class="links"><a href="https://github.com/A-S-A-D-ULLAH/Voids-and-Solders-Detection-using-YoloV5" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> Code</a></div>
+          </div>
+        </article>
+
+        <!-- SegWeld -->
+        <article class="card reveal" data-cat="cv">
+          <div class="thumb"><img src="assets/img/projects/segweld.jpg" alt="Segmented weld region overlay on battery plate X-ray" loading="lazy"></div>
+          <div class="body">
+            <h3>SegWeld: weld segmentation</h3>
+            <p>Pixel-accurate segmentation of welding regions in X-ray images of battery plates using a transformer-based SegFormer model.</p>
+            <div class="tags"><span class="tag">SegFormer</span><span class="tag">Semantic segmentation</span><span class="tag">Hugging Face</span></div>
+            <div class="links"><a href="https://github.com/A-S-A-D-ULLAH/Lane-segmentation-using-Segformer-semantic-segmentation" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> Code</a></div>
+          </div>
+        </article>
+
+        <!-- Almond -->
+        <article class="card reveal" data-cat="cv">
+          <div class="thumb"><img src="assets/img/projects/almond.jpg" alt="Almond tree with detected almonds" loading="lazy"></div>
+          <div class="body">
+            <h3>Almond detection &amp; counting</h3>
+            <p>Counts small almonds on whole trees from high-resolution photos, using tiling and sliced prediction to find tiny objects in large images.</p>
+            <div class="tags"><span class="tag">YOLOv8</span><span class="tag">Sliced inference</span><span class="tag">Small objects</span></div>
+          </div>
+        </article>
+
+        <!-- Frame interpolation -->
+        <article class="card reveal" data-cat="cv">
+          <div class="thumb"><img src="assets/img/projects/interpolation.jpg" alt="Frame interpolation example" loading="lazy"></div>
+          <div class="body">
+            <h3>Frame interpolation with FILM</h3>
+            <p>Generates in-between frames from a few input images for frame-rate upsampling and smooth slow-motion effects.</p>
+            <div class="tags"><span class="tag">FILM</span><span class="tag">TensorFlow</span><span class="tag">Video</span></div>
+          </div>
+        </article>
+
+        <!-- Covid -->
+        <article class="card reveal" data-cat="cv research">
+          <div class="thumb"><img src="assets/img/projects/covid.jpg" alt="Chest X-ray samples" loading="lazy"></div>
+          <div class="body">
+            <h3>COVID-19 detection from chest X-rays</h3>
+            <p>A CNN classifier that separates COVID-positive and negative chest X-rays, with an extra layer-tuned model for comparison.</p>
+            <div class="tags"><span class="tag">CNN</span><span class="tag">Keras</span><span class="tag">Medical imaging</span></div>
+            <div class="links"><a href="https://github.com/A-S-A-D-ULLAH/Covid-19-Detection-using-chest-X-Ray" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> Code</a></div>
+          </div>
+        </article>
+        <!-- More -->
+        <a class="card more reveal" data-cat="cv llm research" href="https://github.com/A-S-A-D-ULLAH?tab=repositories" target="_blank" rel="noopener">
+          <div class="body">
+            <svg class="icon" style="width:40px;height:40px"><use href="#i-github"/></svg>
+            <h3>More on GitHub</h3>
+            <p>Weather classification, crack detection, watermark detection, age and gender prediction, tweet classification and more.</p>
+            <div class="links"><span style="color:var(--accent);font-weight:600">Browse all repositories ↗</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Publications ===== -->
+  <section class="block" id="publications">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Research</div>
+        <h2>Publications</h2>
+      </div>
+      <div class="pubs">
+        <article class="pub reveal" style="background:var(--surface)">
+          <div class="year">2023</div>
+          <div>
+            <h3>Classifying and Localizing Abnormalities in Brain MRI using Channel Attention Based Semi-Bayesian Ensemble Voting Mechanism and Convolutional Auto-Encoder</h3>
+            <p><em>IEEE Access</em>, vol. 11, pp. 75528–75545 · S. M. A. H. Shah, <strong>A. Ullah</strong>, J. Iqbal, G. Mustafa</p>
+            <p>A computer-aided diagnosis system that segments brain tumours on T1-weighted contrast-enhanced MRI with a convolutional auto-encoder and classifies them with an attention-based ensemble.</p>
+            <a href="https://doi.org/10.1109/ACCESS.2023.3294562" target="_blank" rel="noopener">doi:10.1109/ACCESS.2023.3294562 ↗</a>
+          </div>
+        </article>
+        <article class="pub reveal" style="background:var(--surface)">
+          <div class="year">2025</div>
+          <div>
+            <h3>Transfer Learning-Based Contagious Diseases Transmission Video Surveillance: A COVID-19 Case Study</h3>
+            <p><em>International Conference on Smart Systems and Emerging Technologies</em> (Springer)</p>
+            <p>A video surveillance system that detects people breaking safety rules (mask wearing and 2-metre distancing) in crowded scenes in real time.</p>
+            <a href="https://doi.org/10.1007/978-3-031-91235-1_39" target="_blank" rel="noopener">doi:10.1007/978-3-031-91235-1_39 ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="block alt" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Skills</div>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-group reveal">
+          <h3><i>◎</i> Machine learning &amp; AI</h3>
+          <div class="chips">
+            <span class="chip">Computer vision</span><span class="chip">Deep learning</span><span class="chip">Object detection</span><span class="chip">Image segmentation</span><span class="chip">Anomaly detection</span><span class="chip">Automated Optical Inspection</span><span class="chip">Time-series forecasting</span><span class="chip">NLP</span><span class="chip">LLMs</span><span class="chip">Explainable AI</span><span class="chip">Medical imaging</span><span class="chip">Edge AI</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3><i>{ }</i> Programming &amp; frameworks</h3>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">C++</span><span class="chip">SQL</span><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">scikit-learn</span><span class="chip">OpenCV</span><span class="chip">YOLO</span><span class="chip">Anomalib</span><span class="chip">Django</span><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">Qt &amp; PyQt</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3><i>⚙</i> Tools &amp; platforms</h3>
+          <div class="chips">
+            <span class="chip">MLOps</span><span class="chip">ONNX</span><span class="chip">TensorRT</span><span class="chip">NVIDIA Jetson</span><span class="chip">CI/CD</span><span class="chip">Git &amp; GitHub</span><span class="chip">GitLab</span><span class="chip">Docker</span><span class="chip">Grafana</span><span class="chip">AWS</span><span class="chip">Linux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education ===== -->
+  <section class="block" id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Education</div>
+        <h2>Studies</h2>
+      </div>
+      <div class="edu">
+        <div class="edu-card reveal" style="background:var(--surface)">
+          <div class="when">Sep 2025 – Aug 2027 · Brussels, Belgium</div>
+          <h3>Master in Applied Informatics (Artificial Intelligence)</h3>
+          <p>Vrije Universiteit Brussel (VUB)</p>
+        </div>
+        <div class="edu-card reveal" style="background:var(--surface)">
+          <div class="when">Sep 2018 – Jul 2022 · Pakistan</div>
+          <h3>Bachelor in Computer Science</h3>
+          <p>COMSATS University Islamabad</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="block" id="contact" style="padding-top:24px">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div>
+          <h2>Let's talk</h2>
+          <p>Interested in computer vision, anomaly detection or putting ML into production? I'm happy to talk about projects, collaborations and opportunities.</p>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:asad303010@gmail.com"><svg class="icon"><use href="#i-mail"/></svg> asad303010@gmail.com</a>
+          <a href="tel:+32465748211"><svg class="icon"><use href="#i-phone"/></svg> +32 465 74 82 11</a>
+          <a href="https://www.linkedin.com/in/asad-ullah-khan-98241a185/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg> linkedin.com/in/asad-ullah-khan</a>
+          <div><svg class="icon"><use href="#i-pin"/></svg> Brussels, Belgium</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Asad Ullah · Built with plain HTML &amp; CSS</div>
+</footer>
+
+<script src="assets/js/site.js"></script>
 </body>
-
 </html>
